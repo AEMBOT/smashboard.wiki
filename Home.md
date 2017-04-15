@@ -1,1 +1,7 @@
-The Smashboard is an easy to use graphical user interface application that allows users to send and receive data from the Roborio. Widgets display data read and allow the user to manipulate the robot code in real time to match a specific situation. The flexibility that this custom dashboard provides makes the possibilities endless for potential features. Modularity has been maintained in developing the Smashboard and the goal is to continue this so it may be used universally. The Smashboard is a very useful tool and will continue to grow.
+# Welcome to the Smashboard Wiki!
+Here you'll be able to explore the Smashboard application and the details on using it, as well as developing for it. This guide is arranged in easy to use steps so anyone with sufficient background information may follow it with ease.
+
+Now go smash the competition!
+
+Contents
+* [Brief](https://github.com/LibertyRobotics/smashboard/wiki/Brief)
