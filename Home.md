@@ -3,5 +3,5 @@ Here you'll be able to explore the Smashboard application and the details on usi
 
 Now go smash the competition!
 
-Contents
+### Contents
 * [Brief](https://github.com/LibertyRobotics/smashboard/wiki/Brief)
